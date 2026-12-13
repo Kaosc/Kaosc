@@ -7,7 +7,7 @@
 </tr></table>
 
 <table><tr>
-  <td><img height="22" width="22" src="https://ozgekorkmaz.net/images/logo-transparent.webp" /></td><td><a href="https://ozgekorkmaz.net" target="_blank"><small>Özge Korkmaz</small></a></td>
+  <td><img height="22" width="22" src="https://kaosc.dev/images/products/ozgekorkmaz/logo.webp" /></td><td><a href="https://ozgekorkmaz.net" target="_blank"><small>Özge Korkmaz</small></a></td>
   <td><img height="22" width="22" src="https://iremyildizinteriors.com/favicon.ico" /></td><td><a href="https://iremyildizinteriors.com" target="_blank"><small>İrem Yıldız Interiors</small></a></td>
   <td><img height="22" width="22" src="https://lh3.googleusercontent.com/ak-3vc_3akW-gNaXSWtzMzbEhyUiSj7DfSn93ssFyZPhGsFZZTmT6lkXe-bw9azifLUgB272tP1vBte-axssG6ELySQ=s60" /></td><td><a href="https://chromewebstore.google.com/detail/night-city/hbgdgmaingeagmgmcfjpfndeamciggbl" target="_blank"><small>Night City Theme</small></a></td>
 </tr></table>
